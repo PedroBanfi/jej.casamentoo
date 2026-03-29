@@ -42,7 +42,7 @@ h3, h4, h5, h6 {
 
 
 header {
-  background-color: #696865;
+  background-color: #454545;
   padding: 1rem 0;
 }
 
@@ -119,7 +119,7 @@ section.introducao div.paragrafo {
 }
 
 section.introducao div.paragrafo::before {
-  content: "";
+   content: "";
   position: absolute;
   top: 0;
   left: 0;
@@ -161,7 +161,7 @@ section.paginas div.pags nav ul {
 }
 
 section.paginas div.pags nav ul li h3.pri {
-  background-image: linear-gradient(rgba(105, 65, 80, 0.2)), url(../src/images/our-history.png);
+  background-image: linear-gradient(rgba(105, 65, 80, 0.2)), url(../src/images/primeira.png);
   border-radius: 0.5rem;
   background-size: cover;
   background-position: center;
@@ -185,7 +185,7 @@ section.paginas div.pags nav ul li h3.pri a{
 }
 
 section.paginas div.pags nav ul li h3.seg {
-  background-image: linear-gradient(rgba(105, 65, 80, 0.2)), url(../src/images/the-details.png);
+  background-image: linear-gradient(rgba(105, 65, 80, 0.2)), url(../src/images/segunda.png);
   border-radius: 0.5rem;
   background-size: cover;
   background-position: center;
@@ -209,7 +209,7 @@ section.paginas div.pags nav ul li h3.seg a{
 }
 
 section.paginas div.pags nav ul li h3.ter {
-  background-image: linear-gradient(rgba(105, 65, 80, 0.2)), url(../src/images/rsvp.png);
+  background-image: linear-gradient(rgba(105, 65, 80, 0.2)), url(../src/images/terceira.png);
   border-radius: 0.5rem;
   background-size: cover;
   background-position: center;
@@ -233,7 +233,7 @@ section.paginas div.pags nav ul li h3.ter a{
 }
 
 section.paginas div.pags nav ul li h3.qua {
-  background-image: linear-gradient(rgba(105, 65, 80, 0.2)), url(../src/images/registry.png);
+  background-image: linear-gradient(rgba(105, 65, 80, 0.2)), url(../src/images/quarta.png);
   border-radius: 0.5rem;
   background-size: cover;
   background-position: center;
@@ -280,7 +280,7 @@ section.registro div.texto::before {
   width: 100%;
   height: 50vw;
   
-  background-image: linear-gradient(#6941503f, #69415015), url(../src/images/registry-green.png);
+  background-image: linear-gradient(#6941503f, #69415015), url(../src/images/sergey-shmidt-koy6FlCCy5s-unsplash\ 2.png);
   background-size: cover;
   background-position: center;
   
@@ -328,7 +328,6 @@ section.registro div.texto button:hover {
 }
 
 section.dress {
-/*padding:3rem 5rem 3rem vh;*/
 text-align: center;
 }
 section.dress  h3{
@@ -350,7 +349,7 @@ section.dress  {
 /*FOOTER*/
 
 footer{
-    background-color: #E1DBCB;
+    background-color: #454545;
     padding: 3vh 1vw;
 }
 footer h2 {
@@ -389,7 +388,7 @@ footer p{
     position: relative;
     height: 60vw;
     width: 100%;
-    overflow: hidden; /* Esconde as bordas borradas do efeito blur */
+    overflow: hidden; 
     display: flex;
     align-items: center;
     justify-content: center;
@@ -398,7 +397,7 @@ footer p{
 
   section.banner h2 {
     position: relative;
-    z-index: 2; /* Para que o texto fique em cima do fundo */
+    z-index: 2; 
 
     margin: 0;
     text-align: center;
